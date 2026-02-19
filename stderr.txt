@@ -1,0 +1,4 @@
+  File "/home/xrm07/GitHub_Remote/judge_shell_script/main.py", line 2
+    print(n*4
+         ^
+SyntaxError: '(' was never closed

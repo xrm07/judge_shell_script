@@ -1,0 +1,1 @@
+python3 main.py < input.txt > stdout.txt 2> stderr.txt ;if [ $? -ne 0 ];then echo "RE";elif diff -q stdout.txt output.txt > /dev/null;then echo "AC";else echo "WA";fi
